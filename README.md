@@ -26,7 +26,7 @@ Meu objetivo é desenvolver habilidades tecnológicas e criar projetos que contr
 ![SQl](https://i.pinimg.com/1200x/55/a6/87/55a68774132af8cf9df08042577bf067.jpg)
 ![javaScript](https://i.pinimg.com/736x/ee/f9/cc/eef9cc31640aa9fa8790c8a4d02718e3.jpg)
 ![c](https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original)
-![java](https://cdn.iconscout.com/icon/free/png-256/free-java-logo-icon-svg-download-png-1720088.png?f=webp)
+![java](https://skillicons.dev)
 
 ---
 
