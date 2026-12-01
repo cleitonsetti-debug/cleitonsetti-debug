@@ -22,10 +22,10 @@ Meu objetivo é desenvolver habilidades tecnológicas e criar projetos que contr
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![php](https://pngdownload.io/png-image/php-logo-symbol-of-the-scripting-language-web-development-transparent-png-image/)
-![SQl](https://i.pinimg.com/1200x/55/a6/87/55a68774132af8cf9df08042577bf067.jpg)
-![javaScript](https://i.pinimg.com/736x/ee/f9/cc/eef9cc31640aa9fa8790c8a4d02718e3.jpg)
-![c](https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original)
+<img src="https://pngdownload.io/wp-content/uploads/2024/02/PHP-Logo-symbol-of-the-scripting-language-web-development-transparent-PNG-image-jpg.webp" width="35" height="35" alt="php"/>
+<img src="https://i.pinimg.com/1200x/55/a6/87/55a68774132af8cf9df08042577bf067.jpg" width="35" height="35" alt="php"/>
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/960px-JavaScript-logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" width="35" height="35" alt="javaScript"/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" width="35" height="35" alt="C"/>
 <img src="https://jsdelivr.net" width="35" height="35" alt="Java" />
 
 ---
