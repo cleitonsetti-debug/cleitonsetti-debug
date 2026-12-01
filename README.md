@@ -26,7 +26,7 @@ Meu objetivo é desenvolver habilidades tecnológicas e criar projetos que contr
 <img src="https://i.pinimg.com/1200x/55/a6/87/55a68774132af8cf9df08042577bf067.jpg" width="35" height="35" alt="php"/>
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/960px-JavaScript-logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" width="35" height="35" alt="javaScript"/>
 <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" width="35" height="35" alt="C"/>
-![java](https://thumb.wikimedia.org/wikipedia/pt/thumb/3/30/Java_programming_language_logo.svg/1280px-Java_programming_language_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail)
+![java](https://img.shields.io/badge/https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fpt%2Fthumb%2F3%2F30%2FJava_programming_language_logo.svg%2F1280px-Java_programming_language_logo.svg.png%3Futm_source%3Dpt.wikipedia.org%26utm_campaign%3Dindex%26utm_content%3Dthumbnail)
 
 ---
 
