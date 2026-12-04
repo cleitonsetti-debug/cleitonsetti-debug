@@ -44,7 +44,7 @@ Meu objetivo é desenvolver habilidades tecnológicas e criar projetos que contr
 Aqui estão alguns projetos que desenvolvi durante meus estudos:
 
 📌 projeto 1 - [site do resident evil 4 remake] https://cleitonsetti-debug.github.io/re4/#Vis%C3%A3o%20geral%20do%20jogo  
-📌 Projeto 2 – [requisição de materiais]   
+📌 Projeto 2 – [requisição de materiais] https://github.com/cleitonsetti-debug/site-para-Requisi-o-de-Materiais  
 📌 Projeto 3 – [Nome do Projeto]  
 
 ---
