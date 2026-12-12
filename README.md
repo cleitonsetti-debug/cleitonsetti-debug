@@ -24,6 +24,7 @@ Meu objetivo é desenvolver habilidades tecnológicas e criar projetos que contr
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Arduino](https://img.shields.io/badge/C%20para%20Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ---
 
