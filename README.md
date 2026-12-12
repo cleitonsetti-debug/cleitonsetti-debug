@@ -43,7 +43,7 @@ Aqui estão alguns projetos que desenvolvi durante meus estudos:
 
 - 📌 **Projeto 1** – [Site do Resident Evil 4 Remake](https://cleitonsetti-debug.github.io/re4/)
 - 📌 **Projeto 2** – [Requisição de Materiais](https://github.com/cleitonsetti-debug/site-para-Requisi-o-de-Materiais)
-<!-- - 📌 **Projeto 3** – [Nome do Projeto](link-do-projeto) -->
+- 📌 **Projeto 3** - [CMDB](https://github.com/cleitonsetti-debug/CMBD)
 
 ---
 
